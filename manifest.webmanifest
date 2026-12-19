@@ -1,0 +1,17 @@
+{
+  "name": "Planner",
+  "short_name": "Planner",
+  "description": "Planner pessoal para organizar estudos, rotina, corpo e mente, lazer e sonhos.",
+  "lang": "pt-BR",
+  "start_url": "./#inicio",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#fbf8f9",
+  "theme_color": "#7a2048",
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png"},
+    {"src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
